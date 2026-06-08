@@ -1,0 +1,467 @@
+:root {
+    --gallery-ink: #0f1419;
+    --gallery-dark: #1c2333;
+    --gallery-darker: #141a26;
+    --gallery-accent: #b8941f;
+    --gallery-accent-light: #d4af37;
+    --gallery-accent-hover: #9a7b1a;
+    --gallery-cream: #f5f2eb;
+    --gallery-paper: #fdfcfa;
+    --gallery-text: #1e2430;
+    --gallery-muted: #5c6370;
+    --gallery-border: #ddd8ce;
+    --gallery-border-dark: #c4bdb0;
+    --gallery-card-shadow: 0 8px 32px rgba(15, 20, 25, 0.07);
+    --gallery-radius: 4px;
+    --gallery-radius-lg: 8px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--gallery-text);
+    background-color: var(--gallery-cream);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .gallery-brand, .page-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+/* ── Navbar ── */
+.gallery-nav {
+    background: var(--gallery-ink);
+    border-bottom: 3px solid var(--gallery-accent);
+    padding: 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+}
+
+.gallery-nav .container {
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+}
+
+.gallery-brand {
+    font-size: 1.35rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #fff !important;
+}
+
+.gallery-brand i {
+    color: var(--gallery-accent-light);
+}
+
+.gallery-nav .nav-link {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.45rem 0.9rem !important;
+    border-radius: var(--gallery-radius);
+    color: rgba(255, 255, 255, 0.75) !important;
+    transition: color 0.2s, background 0.2s;
+}
+
+.gallery-nav .nav-link:hover,
+.gallery-nav .nav-link.active {
+    color: var(--gallery-accent-light) !important;
+    background: rgba(212, 175, 55, 0.08);
+}
+
+.role-badge {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 2px;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: var(--gallery-accent-light);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.bg-accent {
+    background-color: var(--gallery-accent) !important;
+    color: #fff !important;
+    font-size: 0.65rem;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.2em 0.55em;
+    vertical-align: middle;
+}
+
+.gallery-nav .btn-outline-light {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-color: rgba(255, 255, 255, 0.25);
+    border-radius: var(--gallery-radius);
+}
+
+.gallery-nav .btn-outline-light:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--gallery-accent-light);
+    color: var(--gallery-accent-light) !important;
+}
+
+/* ── Main ── */
+.gallery-main {
+    min-height: calc(100vh - 148px);
+    background:
+        linear-gradient(180deg, rgba(255,255,255,0.4) 0%, transparent 120px),
+        var(--gallery-cream);
+}
+
+.gallery-footer {
+    background: var(--gallery-ink);
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    padding: 1rem 0 !important;
+}
+
+/* ── Page header ── */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--gallery-border);
+    position: relative;
+}
+
+.page-header::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 80px;
+    height: 2px;
+    background: var(--gallery-accent);
+}
+
+.page-title {
+    font-size: 2.1rem;
+    margin: 0;
+    color: var(--gallery-ink);
+}
+
+.page-subtitle {
+    font-size: 0.8125rem;
+    color: var(--gallery-muted);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-top: 0.25rem;
+}
+
+/* ── Cards ── */
+.gallery-card {
+    background: var(--gallery-paper);
+    border: 1px solid var(--gallery-border);
+    border-radius: var(--gallery-radius-lg);
+    box-shadow: var(--gallery-card-shadow);
+    overflow: hidden;
+}
+
+.gallery-card-header {
+    background: var(--gallery-dark);
+    color: #fff;
+    padding: 1rem 1.5rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid var(--gallery-accent);
+}
+
+.gallery-card-body {
+    padding: 1.75rem;
+}
+
+/* ── Tables ── */
+.gallery-table {
+    background: var(--gallery-paper);
+    border: 1px solid var(--gallery-border);
+    border-radius: var(--gallery-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--gallery-card-shadow);
+}
+
+.gallery-table thead {
+    background: var(--gallery-dark);
+    color: #fff;
+}
+
+.gallery-table thead th {
+    font-weight: 500;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    border: none;
+    padding: 0.9rem 1rem;
+    white-space: nowrap;
+}
+
+.gallery-table tbody td {
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+    border-color: var(--gallery-border);
+    font-size: 0.875rem;
+}
+
+.gallery-table tbody tr {
+    transition: background 0.15s;
+}
+
+.gallery-table tbody tr:hover {
+    background: rgba(184, 148, 31, 0.04);
+}
+
+.gallery-table tfoot th {
+    background: var(--gallery-cream);
+    font-size: 0.875rem;
+    letter-spacing: 0.02em;
+    border-color: var(--gallery-border);
+}
+
+/* ── Images ── */
+.thumbnail {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: var(--gallery-radius);
+    border: 1px solid var(--gallery-border-dark);
+    background: var(--gallery-cream);
+}
+
+.thumbnail-lg {
+    width: 100%;
+    max-width: 460px;
+    border-radius: var(--gallery-radius-lg);
+    border: 1px solid var(--gallery-border);
+    box-shadow: var(--gallery-card-shadow);
+    background: var(--gallery-cream);
+}
+
+/* ── Buttons ── */
+.btn-accent {
+    background: var(--gallery-accent);
+    border-color: var(--gallery-accent);
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    background: var(--gallery-accent-hover);
+    border-color: var(--gallery-accent-hover);
+    color: #fff;
+}
+
+.btn-gallery {
+    border-radius: var(--gallery-radius);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    padding: 0.45rem 1rem;
+}
+
+/* ── Forms ── */
+.form-control, .form-select {
+    border-radius: var(--gallery-radius);
+    border: 1px solid var(--gallery-border-dark);
+    padding: 0.6rem 0.85rem;
+    background: #fff;
+    font-size: 0.875rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--gallery-accent);
+    box-shadow: 0 0 0 3px rgba(184, 148, 31, 0.15);
+    background: #fff;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--gallery-muted);
+    margin-bottom: 0.4rem;
+}
+
+.invalid-feedback {
+    font-size: 0.78rem;
+}
+
+.gallery-alert {
+    border-radius: var(--gallery-radius-lg);
+    border: none;
+    font-size: 0.875rem;
+}
+
+/* ── Detail ── */
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.detail-label {
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gallery-muted);
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+}
+
+.detail-value {
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
+    color: var(--gallery-text);
+}
+
+.detail-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.25rem;
+    color: var(--gallery-accent);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+/* ── Empty state ── */
+.empty-state {
+    text-align: center;
+    padding: 3.5rem 2rem;
+    color: var(--gallery-muted);
+}
+
+.empty-state i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    opacity: 0.35;
+    color: var(--gallery-accent);
+}
+
+/* ── Login ── */
+.login-body {
+    background: var(--gallery-ink);
+    min-height: 100vh;
+}
+
+.login-overlay {
+    background:
+        radial-gradient(ellipse at 20% 50%, rgba(184, 148, 31, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(255, 255, 255, 0.03) 0%, transparent 50%);
+}
+
+.login-icon {
+    font-size: 2.5rem;
+    color: var(--gallery-accent-light);
+}
+
+.login-title {
+    color: #fff;
+    font-size: 2.4rem;
+    margin-top: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.login-subtitle {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.8125rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.login-card {
+    background: var(--gallery-paper);
+    border-radius: var(--gallery-radius-lg);
+    padding: 2.25rem;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+    border: 1px solid var(--gallery-border);
+    border-top: 3px solid var(--gallery-accent);
+}
+
+.login-card .form-label {
+    color: var(--gallery-muted);
+}
+
+.login-credentials {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--gallery-border);
+    font-size: 0.75rem;
+    color: var(--gallery-muted);
+}
+
+.login-credentials code {
+    font-size: 0.72rem;
+    color: var(--gallery-accent);
+    background: rgba(184, 148, 31, 0.08);
+    padding: 0.1rem 0.35rem;
+    border-radius: 2px;
+}
+
+/* ── Error pages ── */
+.error-body {
+    background: var(--gallery-cream);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.error-page {
+    text-align: center;
+    padding: 3rem 1rem;
+    width: 100%;
+}
+
+.error-code {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5.5rem;
+    color: var(--gallery-accent);
+    line-height: 1;
+    font-weight: 700;
+}
+
+.error-message {
+    font-size: 1rem;
+    color: var(--gallery-muted);
+    margin: 1rem 0 0.5rem;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .page-title {
+        font-size: 1.65rem;
+    }
+}
